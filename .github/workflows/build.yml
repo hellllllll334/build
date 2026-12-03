@@ -19,7 +19,7 @@ jobs:
         run: |
           git clone https://github.com/MeteorDevelopment/meteor-addon-template template
           cd template
-          git checkout 1.21.11 2>/dev/null || echo "No 1.21.11 branch, using default branch"
+          git checkout 6b0dbef
           rm -rf src
           cp -r ../src ./src
           sed -i 's/^archives_base_name=.*/archives_base_name=sky-builder/' gradle.properties
