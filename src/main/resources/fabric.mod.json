@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "entity-control-plus",
+  "version": "${version}",
+  "name": "Entity Control+",
+  "description": "Meteor's Entity Control with horizontal and fly speed sliders raised to 100.",
+  "authors": ["Sky"],
+  "icon": "assets/entitycontrolplus/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": ["com.sky.entitycontrol.EntityControlPlusAddon"]
+  },
+  "mixins": ["entity-control-plus.mixins.json"],
+  "custom": {
+    "meteor-client:color": "255,105,180",
+    "modmenu": { "parent": { "id": "meteor-client" } }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["${mc_version}"],
+    "meteor-client": "*"
+  }
+}

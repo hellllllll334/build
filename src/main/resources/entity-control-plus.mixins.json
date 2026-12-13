@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.sky.entitycontrol.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AbstractBoatEntityMixin",
+    "ClientPlayerEntityMixin",
+    "MobEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
