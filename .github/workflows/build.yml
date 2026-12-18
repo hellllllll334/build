@@ -4,6 +4,9 @@ on:
     branches: [auto-verify-link]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -25,6 +28,12 @@ jobs:
 
       - name: Build with Gradle
         run: ./gradlew build
+
+      - name: Upload jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: auto-verify-link
+          path: build/libs/
 
       - name: Release
         uses: softprops/action-gh-release@v2
