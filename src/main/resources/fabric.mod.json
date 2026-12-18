@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "auto-verify-link",
+  "version": "${version}",
+  "name": "Auto Verify Link",
+  "description": "Opens 6b6t's verify link in your browser when the server sends it in chat.",
+  "authors": ["Sky"],
+  "icon": "assets/autoverify/icon.png",
+  "environment": "client",
+  "entrypoints": { "meteor": ["com.sky.autoverify.AutoVerifyAddon"] },
+  "custom": {
+    "meteor-client:color": "255,105,180",
+    "modmenu": { "parent": { "id": "meteor-client" } }
+  },
+  "depends": { "java": ">=21", "minecraft": ["${mc_version}"], "meteor-client": "*" }
+}
